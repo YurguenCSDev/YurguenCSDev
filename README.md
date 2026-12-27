@@ -46,7 +46,6 @@ I'm passionate about building software that goes beyond functionality, creating 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![SAP Business One](https://img.shields.io/badge/SAP_Business_One-0FAAFF?style=flat-square&logo=sap&logoColor=white)
-![SAP UI5](https://img.shields.io/badge/SAP_UI5-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![EF Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square)
 
@@ -64,8 +63,6 @@ I'm passionate about building software that goes beyond functionality, creating 
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-333333?style=flat-square)
-![OData](https://img.shields.io/badge/OData-333333?style=flat-square)
-![SOAP](https://img.shields.io/badge/SOAP-333333?style=flat-square)
 ![IIS](https://img.shields.io/badge/IIS-0078D4?style=flat-square)
 
 ## Engineering Principles
