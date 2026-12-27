@@ -1,14 +1,18 @@
 
-# Hi, I'm Yurguen Campos 👋
+<h1 align="center">Hi, I'm Yurguen Campos 👋</h1>
 
-**Lead Software Developer · Software Architecture · Enterprise Integrations**
+<p align="center">
+  <strong>Lead Software Developer</strong><br>
+  Software Architecture · Enterprise Integrations · Backend Engineering
+</p>
 
-📍 Costa Rica
+<p align="center">
+  📍 Costa Rica &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/yurguen-campos-cr506/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:yurguen.cs.dev@outlook.com">Contact me</a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yurguen-campos-cr506/)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-333333?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:yurguen.cs.dev@outlook.com)
-
----
 
 ## Building software with purpose.
 
